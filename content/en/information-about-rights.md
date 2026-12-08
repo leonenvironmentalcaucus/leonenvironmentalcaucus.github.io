@@ -27,10 +27,9 @@ For a Healthy and Safe World, People’s Rights Matter
 
 You can print out these flyers and offer the following flyers to small businesses, houses of worship, libraries, or anywhere that has a bulletin board.
 
-[Information About Your Rights Flyer](/pdf/information-about-rights-1.pdf)
+[Information About Your Rights Flyer](/pdf/Information-about-rights-1.pdf)
 
 * Immigrant Legal Resource Center
-  * ["I Have Rights!" Red Cards / Tarjetas Rojas](https://www.ilrc.org/red-cards-tarjetas-rojas)
   * [Conozca sus derechos](https://www.aclu.org/files/kyr/MKG17-KYR-PoliceImmigrationFBI-OnePager-Spanish-v01.pdf)
 * ACLU
   * [Know Your Rights](https://www.aclu.org/files/kyr/MKG17-KYR-PoliceImmigrationFBI-OnePager-English-v01.pdf)
